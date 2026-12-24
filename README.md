@@ -1,0 +1,2 @@
+# SpkEzBot
+Bot for SpeakEasy
